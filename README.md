@@ -2,9 +2,7 @@
 
 ### Generative Music System — Lurrus
 
-\<p align="center">
-&#x20; \<img src="./cover.png" alt="Lurrus - Exhume" width="400">
-\</p>
+![Lurrus - Exhume](cover.png)
 
 *Exhume* is a generative music system developed entirely in Pure Data by Behrang Hakami and released as a recording under the artist name **Lurrus** on **Udoria**.
 
