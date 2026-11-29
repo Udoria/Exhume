@@ -39,6 +39,7 @@ The patch can also be opened in standard Pure Data, provided the required extern
 4. Open the Exhume.pd patch in plugdata.
 5. Enable DSP if nessesary (most likely not).
 6. Wait a few moments and the system will start playing itself.
+7. Press the button on the right side to open the patch an see how the system is built.
 
 The system can be explored, modified, and recorded to produce different realizations of the composition.
 
