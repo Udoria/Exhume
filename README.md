@@ -1,6 +1,6 @@
 # Exhume
 
-### Generative Music System — Lurrus
+### Generative Music System — Exhume
 
 ![Lurrus - Exhume](cover.png)
 
