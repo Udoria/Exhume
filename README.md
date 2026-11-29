@@ -36,9 +36,9 @@ The patch can also be opened in standard Pure Data, provided the required extern
 1. Download the repository using **Code → Download ZIP** or clone it using Git.
 2. Extract the downloaded files.
 3. Install plugdata (version 0.9.3 or later).
-4. Open the main `.pd` patch in plugdata.
-5. Enable DSP (audio processing).
-6. Use the controls provided in the patch to operate the generative system.
+4. Open the Exhume.pd patch in plugdata.
+5. Enable DSP if nessesary (most likely not).
+6. Wait a few moments and the system will start playing itself.
 
 The system can be explored, modified, and recorded to produce different realizations of the composition.
 
