@@ -4,13 +4,13 @@
 
 ![Lurrus - Exhume](cover.png)
 
-*Exhume* is a generative music system developed entirely in Pure Data by Behrang Hakami and released under the artist name **Lurrus** on **Udoria**.
+*Exhume* is a generative system developed entirely in Pure Data by Behrang Hakami and released under the artist name **Lurrus** on **Udoria**.
 
 ## About the Project
 
 *Exhume* explores themes of loss, isolation, and the process of rediscovering what has been buried within oneself.
 
-The composition was created using a generative music system programmed in Pure Data. Rather than following a predetermined compositional structure, the system uses probability and chance to influence how the music unfolds, allowing the arrangement to evolve independently.
+The composition was created using a generative system programmed in Pure Data. Rather than following a predetermined compositional structure, the system uses probability and chance to influence how the music unfolds, allowing the arrangement to evolve independently.
 
 The project is available in two forms: as a **mastered digital album on [Bandcamp](https://udoria.bandcamp.com/album/exhume)**, capturing one realization of the generative composition, and as an **open-source Pure Data system here on GitHub**, allowing others to explore, modify, and generate their own realizations of the work.
 
@@ -64,7 +64,7 @@ The original generative system code by Behrang Hakami is released under the **MI
 
 You are free to use, modify, and redistribute the original code, including for commercial purposes, provided that the applicable copyright and licence notices are retained.
 
-Bryan Lake's *Nouveau Plate Reverb* implementation is acknowledged separately. Its inclusion does not automatically place Bryan's original work under the MIT License.
+Bryan Lake's *Nouveau Plate Reverb* implementation is acknowledged separately.
 
 See the `LICENSE` file for the full licensing terms covering the original code.
 
